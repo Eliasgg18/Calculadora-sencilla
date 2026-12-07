@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Calculadora sencilla</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="calculadora">
+    <h1>Calculadora sencilla</h1>
+
+    <section class="pantalla" aria-live="polite">
+      <div id="operacion" class="operacion"></div>
+      <div id="resultado" class="resultado">0</div>
+    </section>
+
+    <section class="teclas" id="teclas">
+      <button data-accion="borrar-todo" class="especial">C</button>
+      <button data-accion="borrar-ultimo" class="especial">⌫</button>
+      <button data-operador="/" class="operador">÷</button>
+      <button data-operador="*" class="operador">×</button>
+
+      <button data-numero="7">7</button>
+      <button data-numero="8">8</button>
+      <button data-numero="9">9</button>
+      <button data-operador="-" class="operador">−</button>
+
+      <button data-numero="4">4</button>
+      <button data-numero="5">5</button>
+      <button data-numero="6">6</button>
+      <button data-operador="+" class="operador">+</button>
+
+      <button data-numero="1">1</button>
+      <button data-numero="2">2</button>
+      <button data-numero="3">3</button>
+      <button data-accion="igual" class="igual">=</button>
+
+      <button data-numero="0" class="cero">0</button>
+      <button data-accion="punto">.</button>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
