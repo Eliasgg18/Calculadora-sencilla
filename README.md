@@ -1,10 +1,10 @@
-# 🧮 Calculadora sencilla
+# Calculadora sencilla
 
 Calculadora web para realizar las operaciones aritméticas básicas: **suma, resta, multiplicación y división**. Hecha con HTML, CSS y JavaScript puro, sin librerías.
 
 Proyecto de formación del programa **Análisis y Desarrollo de Software (ADSO) – SENA**.
 
-## ✨ Funciones
+## Funciones
 
 - Suma, resta, multiplicación y división
 - Números decimales
@@ -14,7 +14,7 @@ Proyecto de formación del programa **Análisis y Desarrollo de Software (ADSO) 
 - Se puede usar con el mouse o con el teclado
 - Diseño adaptable y sencillo
 
-## 🚀 Cómo usarla
+## Cómo usarla
 
 1. Descarga o clona el repositorio:
    ```bash
@@ -24,7 +24,7 @@ Proyecto de formación del programa **Análisis y Desarrollo de Software (ADSO) 
 
 No necesita instalar nada.
 
-## ⌨️ Atajos de teclado
+## Atajos de teclado
 
 | Tecla | Acción |
 |---|---|
@@ -35,7 +35,7 @@ No necesita instalar nada.
 | `Backspace` | Borrar último dígito |
 | `Esc` | Borrar todo |
 
-## 📁 Estructura
+## Estructura
 
 ```
 calculadora-sencilla/
@@ -45,11 +45,11 @@ calculadora-sencilla/
 └── README.md    # Este archivo
 ```
 
-## 🛠️ Tecnologías
+## Tecnologías
 
 HTML5 · CSS3 · JavaScript
 
-## 👤 Autor
+## Autor
 
 **Elias García** – Aprendiz ADSO, SENA (Colombia)
 GitHub: [@Eliasgg18](https://github.com/Eliasgg18)
